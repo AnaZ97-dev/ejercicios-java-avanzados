@@ -5,7 +5,7 @@ Proyecto que evalúa la manipulación de tipos avanzados de datos: arrays, caden
 ## 🛠️ Tecnologías y Herramientas
 *   **Lenguaje:** Java (JDK 17)
 *   **Entorno:** Consola de texto
-*   **Librerías:** `java.util.Scanner`, `java.util.regex.Pattern`, `java.util.regex.Matcher`
+*   **Librerías:** java.util.Scanner, java.util.regex.Pattern, java.util.regex.Matcher
 
 ## 🎯 Ejercicios Incluidos
 
@@ -26,8 +26,8 @@ Total de animales encontrados: 4
 
 
 ### 2. Validación de Identificadores de Empleado (Expresiones Regulares)
-*   **Conceptos:** `Pattern`, `Matcher`, expresiones regulares.
-*   **Descripción:** Utiliza regex para encontrar identificadores válidos (formato `EMP-XXX` + letra A-M) en una cadena de texto.
+*   **Conceptos:** Pattern, Matcher, expresiones regulares.
+*   **Descripción:** Utiliza regex para encontrar identificadores válidos (formato EMP-XXX + letra A-M) en una cadena de texto.
 *   **Ejemplo de ejecución:**
 
 Identificador 1: EMP-204A
@@ -41,31 +41,37 @@ Total validos: 3
 *   **Descripción:** Rellena una matriz 5x5 con temperaturas aleatorias y marca alertas en una segunda matriz cuando una celda supera los 30 grados y es mayor que su vecino superior.
 *   **Ejemplo de ejecución:**
 
-MATRIZ TEMPERATURAS
-22 18 35 36 18 
-26 35 29 33 24 
-30 27 18 22 20 
-35 38 17 25 21 
-38 39 17 20 15 
+Matriz Temperaturas:
+22 35 18 31 29
+19 38 33 25 34
+28 21 36 39 20
+32 29 17 31 35
+24 33 30 28 37
 
-MATRIZ ALERTAS
- -   -   -   -   -  
- -   A   -   -   -  
- -   -   -   -   -  
- A   A   -   -   -  
- A   A   -   -   -  
+Matriz Alertas:
+- - - - -
+- A A - A
+- - A A -
+A - - - A
+- A - - A
 
-Total de alertas detectadas: 5
+Total de alertas detectadas: 8
 
 
 ## 🚀 Cómo compilar y ejecutar
-Al tratarse de archivos `.java` independientes, puedes compilarlos y ejecutarlos desde la terminal:
+Al tratarse de archivos .java independientes, puedes compilarlos y ejecutarlos desde la terminal:
 
-```bash
-# Compilar todos los archivos
 javac Ejercicio1.java Ejercicio2.java Ejercicio3.java
-
-# Ejecutar cada ejercicio
 java Ejercicio1
 java Ejercicio2
 java Ejercicio3
+
+
+También puedes abrirlos en cualquier IDE (NetBeans, IntelliJ, Eclipse) creando un proyecto nuevo y copiando los archivos dentro de la carpeta src.
+
+## 📁 Estructura del repositorio
+
+├── Ejercicio1.java
+├── Ejercicio2.java
+├── Ejercicio3.java
+└── README.md
